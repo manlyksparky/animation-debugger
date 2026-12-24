@@ -10,7 +10,7 @@ Finds the exact frames where a UI animation breaks, fixes the cause in code, and
 |---|---|
 | At frame 8 the finished card shows for a single frame, then vanishes and animates in. | The card is hidden from its first frame, so the only thing you see is the animation. |
 
-Frame 8 is held here so you can see it. Easing and duration are the same on both sides. To step through it yourself, open `docs/index.html` in a browser.
+Frame 8 is held here so you can see it. Easing and duration are the same on both sides. [Step through it yourself →](https://manlyksparky.github.io/animation-debugger/docs/)
 
 ### Try asking
 
@@ -37,3 +37,7 @@ Needs Python 3 and ffmpeg 5.1+. Recording web pages also needs Node 22+ and Chro
 - [Read the skill →](SKILL.md)
 - [Broken animations to try it on →](fixtures/defects.html)
 - [Test prompts →](evals.md)
+
+## License
+
+[MIT](LICENSE)
